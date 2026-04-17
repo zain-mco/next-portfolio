@@ -1,4 +1,6 @@
 import { prisma } from '@/lib/prisma'
+
+export const revalidate = 60;
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import About from '@/components/About'
